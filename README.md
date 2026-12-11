@@ -140,6 +140,17 @@ O Streamlit abrirá o dashboard no navegador, normalmente no endereço:
 http://localhost:8501
 ```
 
+## 📸 Demonstração do projeto
+
+### Dashboard de vendas
+
+![Dashboard Data Pilot](capturas_de_tela/dashboard.png)
+
+### Assistente de IA
+
+![Assistente de IA Data Pilot](capturas_de_tela/chat.png)
+
+
 ## 🤖 Ferramentas disponíveis para o assistente
 
 O assistente utiliza funções Python para obter os indicadores diretamente dos dados tratados.
